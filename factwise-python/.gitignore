@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# Local Database
+db/
+
+# Exported Files
+out/
+
+# Django
+db.sqlite3
+
+# Environment Variables
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
